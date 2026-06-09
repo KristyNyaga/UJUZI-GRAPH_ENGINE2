@@ -1,0 +1,126 @@
+{% extends 'recommender/base.html' %}
+
+{% block title %}Dashboard — Ujuzi{% endblock %}
+
+{% block content %}
+<div class="page-header mb-4">
+    <h1 class="fw-bold">Career Dashboard</h1>
+    <p class="text-muted mb-0">Upload your resume or paste CV text to extract and expand your skills.</p>
+</div>
+
+<div class="row g-4">
+    <div class="col-lg-8">
+        <div class="card ujuzi-card shadow-sm">
+            <div class="card-header ujuzi-card-header">
+                <h5 class="mb-0"><i class="bi bi-file-earmark-text me-2"></i>Resume Scan</h5>
+            </div>
+            <div class="card-body">
+                <form method="post" action="{% url 'scan_resume' %}" enctype="multipart/form-data" id="scanForm">
+                    {% csrf_token %}
+
+                    <div class="mb-3">
+                        <label class="form-label fw-semibold">{{ scan_form.profile_title.label }}</label>
+                        {{ scan_form.profile_title }}
+                        <div class="form-text">Optional — auto-generated if left blank.</div>
+                    </div>
+
+                    <ul class="nav nav-tabs ujuzi-tabs mb-3" role="tablist">
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link active" data-bs-toggle="tab" data-bs-target="#pasteTab" type="button">
+                                <i class="bi bi-clipboard me-1"></i>Paste CV Text
+                            </button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" data-bs-toggle="tab" data-bs-target="#uploadTab" type="button">
+                                <i class="bi bi-upload me-1"></i>Upload File
+                            </button>
+                        </li>
+                    </ul>
+
+                    <div class="tab-content">
+                        <div class="tab-pane fade show active" id="pasteTab">
+                            <label class="form-label fw-semibold">{{ scan_form.cv_text.label }}</label>
+                            {{ scan_form.cv_text }}
+                        </div>
+                        <div class="tab-pane fade" id="uploadTab">
+                            <label class="form-label fw-semibold">{{ scan_form.resume_file.label }}</label>
+                            {{ scan_form.resume_file }}
+                            <div class="form-text">Supports .txt files. For PDF/DOCX, paste text in the other tab.</div>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-lg mt-4" id="scanBtn">
+                        <i class="bi bi-search me-2"></i>Scan &amp; Expand Skills
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-lg-4">
+        <div class="card ujuzi-card shadow-sm h-100">
+            <div class="card-header ujuzi-card-header">
+                <h5 class="mb-0"><i class="bi bi-clock-history me-2"></i>Last Resume Scan</h5>
+            </div>
+            <div class="card-body d-flex flex-column">
+                {% if last_resume %}
+                <div class="last-scan-summary flex-grow-1">
+                    <h6 class="fw-bold text-primary">{{ last_resume.profile_title }}</h6>
+                    <p class="text-muted small mb-3">
+                        <i class="bi bi-calendar3 me-1"></i>
+                        {{ last_resume.scanned_at|date:"M d, Y — H:i" }}
+                    </p>
+
+                    <div class="row g-2 mb-3">
+                        <div class="col-4">
+                            <div class="stat-pill text-center">
+                                <div class="stat-value">{{ last_resume.explicit_skill_count }}</div>
+                                <div class="stat-label">Explicit</div>
+                            </div>
+                        </div>
+                        <div class="col-4">
+                            <div class="stat-pill text-center">
+                                <div class="stat-value">{{ last_resume.inferred_skill_count }}</div>
+                                <div class="stat-label">Implicit</div>
+                            </div>
+                        </div>
+                        <div class="col-4">
+                            <div class="stat-pill text-center">
+                                <div class="stat-value">{{ last_resume.total_skill_count }}</div>
+                                <div class="stat-label">Total</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    {% if last_resume.cv_snippet %}
+                    <p class="small text-muted cv-snippet">"{{ last_resume.cv_snippet|truncatechars:120 }}"</p>
+                    {% endif %}
+                </div>
+
+                <div class="d-grid gap-2 mt-auto">
+                    <a href="{% url 'skills_result' resume_id=last_resume.resume_id %}" class="btn btn-outline-primary btn-sm">
+                        View Skills
+                    </a>
+                    <a href="{% url 'explore_jobs' resume_id=last_resume.resume_id %}" class="btn btn-primary btn-sm">
+                        Explore Jobs
+                    </a>
+                </div>
+                {% else %}
+                <div class="text-center py-4 text-muted">
+                    <i class="bi bi-inbox display-4 d-block mb-3 opacity-50"></i>
+                    <p class="mb-0">No scans yet. Upload or paste your CV to get started.</p>
+                </div>
+                {% endif %}
+            </div>
+        </div>
+
+        <div class="card ujuzi-card shadow-sm mt-4">
+            <div class="card-body text-center">
+                <i class="bi bi-folder2 text-primary fs-3"></i>
+                <h6 class="mt-2 mb-1">{{ resume_count }} Saved Profile{{ resume_count|pluralize }}</h6>
+                <a href="{% url 'resume_manager' %}" class="btn btn-link btn-sm">Manage Profiles</a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

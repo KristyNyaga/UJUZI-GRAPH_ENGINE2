@@ -1,0 +1,81 @@
+{% extends 'recommender/base.html' %}
+
+{% block title %}Explore Jobs — Ujuzi{% endblock %}
+
+{% block content %}
+<div class="page-header mb-4">
+    <nav aria-label="breadcrumb">
+        <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a href="{% url 'dashboard' %}">Dashboard</a></li>
+            <li class="breadcrumb-item"><a href="{% url 'skills_result' resume_id=resume.resume_id %}">Skills</a></li>
+            <li class="breadcrumb-item active">Explore Jobs</li>
+        </ol>
+    </nav>
+    <h1 class="fw-bold">Top Job Matches</h1>
+    <p class="text-muted mb-0">Your best-fitting roles based on {{ resume.profile_title }}</p>
+</div>
+
+{% if jobs %}
+<div class="row g-4">
+    {% for job in jobs %}
+    <div class="col-12">
+        <div class="card ujuzi-card shadow-sm job-match-card">
+            <div class="card-body">
+                <div class="row align-items-center">
+                    <div class="col-lg-8">
+                        <div class="d-flex align-items-start gap-3">
+                            <div class="rank-badge">#{{ forloop.counter }}</div>
+                            <div>
+                                <h5 class="fw-bold mb-1">{{ job.job_title }}</h5>
+                                <p class="text-muted small mb-2">
+                                    {{ job.matched_count }} of {{ job.total_required }} essential skills matched
+                                    &middot; {{ job.missing_count }} gap{{ job.missing_count|pluralize }}
+                                </p>
+                                {% if job.missing_skills %}
+                                <div class="missing-skills-list">
+                                    <span class="small fw-semibold text-danger me-2">Missing:</span>
+                                    {% for skill in job.missing_skills %}
+                                    <span class="skill-badge skill-missing">{{ skill.label }}</span>
+                                    {% endfor %}
+                                </div>
+                                {% else %}
+                                <span class="badge bg-success">Full match — no gaps!</span>
+                                {% endif %}
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 text-lg-end mt-3 mt-lg-0">
+                        <div class="match-score-circle mx-lg-0 ms-auto mb-3
+                            {% if job.match_score >= 75 %}match-high
+                            {% elif job.match_score >= 50 %}match-mid
+                            {% else %}match-low{% endif %}">
+                            <span class="match-value">{{ job.match_score }}%</span>
+                            <span class="match-label">Match</span>
+                        </div>
+                        <a href="{% url 'discover_jobs' resume_id=resume.resume_id %}?job={{ job.job_uri|urlencode }}"
+                           class="btn btn-outline-primary btn-sm">
+                            <i class="bi bi-signpost-2 me-1"></i>Discover Pathway
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    {% endfor %}
+</div>
+{% else %}
+<div class="card ujuzi-card shadow-sm">
+    <div class="card-body text-center py-5 text-muted">
+        <i class="bi bi-search display-4 d-block mb-3 opacity-50"></i>
+        <p class="mb-0">No job matches found. Ensure your skill profile has been expanded.</p>
+    </div>
+</div>
+{% endif %}
+
+<div class="mt-4">
+    <a href="{% url 'discover_jobs' resume_id=resume.resume_id %}" class="btn btn-outline-primary">
+        <i class="bi bi-bullseye me-1"></i>Discover a Specific Role
+    </a>
+    <a href="{% url 'skills_result' resume_id=resume.resume_id %}" class="btn btn-link">Back to Skills</a>
+</div>
+{% endblock %}

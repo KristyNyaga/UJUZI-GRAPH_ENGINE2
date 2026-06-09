@@ -1,0 +1,357 @@
+:root {
+    --ujuzi-primary: #1a56db;
+    --ujuzi-primary-dark: #1241a8;
+    --ujuzi-primary-light: #3b82f6;
+    --ujuzi-accent: #60a5fa;
+    --ujuzi-bg: #f0f5ff;
+    --ujuzi-surface: #ffffff;
+    --ujuzi-text: #1e293b;
+    --ujuzi-muted: #64748b;
+    --ujuzi-border: #dbeafe;
+    --ujuzi-radius: 12px;
+    --ujuzi-shadow: 0 4px 20px rgba(26, 86, 219, 0.08);
+}
+
+body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    background: var(--ujuzi-bg);
+    color: var(--ujuzi-text);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+/* Navbar */
+.ujuzi-navbar {
+    background: linear-gradient(135deg, var(--ujuzi-primary-dark) 0%, var(--ujuzi-primary) 100%);
+    box-shadow: 0 2px 12px rgba(26, 86, 219, 0.25);
+}
+
+.ujuzi-navbar .nav-link.active {
+    font-weight: 600;
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 8px;
+}
+
+/* Cards */
+.ujuzi-card {
+    border: 1px solid var(--ujuzi-border);
+    border-radius: var(--ujuzi-radius);
+    overflow: hidden;
+    background: var(--ujuzi-surface);
+}
+
+.ujuzi-card-header {
+    background: linear-gradient(90deg, #eff6ff 0%, #f8fafc 100%);
+    border-bottom: 1px solid var(--ujuzi-border);
+    padding: 1rem 1.25rem;
+}
+
+/* Auth pages */
+.auth-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background: linear-gradient(160deg, var(--ujuzi-primary-dark) 0%, var(--ujuzi-primary) 40%, var(--ujuzi-accent) 100%);
+    padding: 2rem 1rem;
+}
+
+.auth-card {
+    background: var(--ujuzi-surface);
+    border-radius: 16px;
+    padding: 2.5rem;
+    max-width: 480px;
+    width: 100%;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+}
+
+.auth-logo {
+    width: 64px;
+    height: 64px;
+    background: linear-gradient(135deg, var(--ujuzi-primary) 0%, var(--ujuzi-accent) 100%);
+    border-radius: 16px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 1.75rem;
+}
+
+/* Buttons */
+.btn-primary {
+    background: var(--ujuzi-primary);
+    border-color: var(--ujuzi-primary);
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+    background: var(--ujuzi-primary-dark);
+    border-color: var(--ujuzi-primary-dark);
+}
+
+.btn-outline-primary {
+    color: var(--ujuzi-primary);
+    border-color: var(--ujuzi-primary);
+}
+
+.btn-outline-primary:hover {
+    background: var(--ujuzi-primary);
+    border-color: var(--ujuzi-primary);
+}
+
+/* Tabs */
+.ujuzi-tabs .nav-link {
+    color: var(--ujuzi-muted);
+    border: none;
+    border-bottom: 2px solid transparent;
+    border-radius: 0;
+}
+
+.ujuzi-tabs .nav-link.active {
+    color: var(--ujuzi-primary);
+    background: transparent;
+    border-bottom-color: var(--ujuzi-primary);
+    font-weight: 600;
+}
+
+/* Skill badges */
+.skill-cloud {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.skill-badge {
+    display: inline-block;
+    padding: 0.35rem 0.75rem;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+.skill-explicit {
+    background: #dbeafe;
+    color: var(--ujuzi-primary-dark);
+    border: 1px solid #93c5fd;
+}
+
+.skill-implicit {
+    background: #e0f2fe;
+    color: #0369a1;
+    border: 1px solid #7dd3fc;
+}
+
+.skill-missing {
+    background: #fef2f2;
+    color: #b91c1c;
+    border: 1px solid #fecaca;
+}
+
+/* Stats */
+.stat-pill {
+    background: #eff6ff;
+    border: 1px solid var(--ujuzi-border);
+    border-radius: 10px;
+    padding: 0.75rem 0.5rem;
+}
+
+.stat-value {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--ujuzi-primary);
+    line-height: 1;
+}
+
+.stat-label {
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--ujuzi-muted);
+    margin-top: 0.25rem;
+}
+
+.cv-snippet {
+    font-style: italic;
+    border-left: 3px solid var(--ujuzi-accent);
+    padding-left: 0.75rem;
+}
+
+/* Match score */
+.match-score-circle {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border: 4px solid;
+    background: white;
+}
+
+.match-high {
+    border-color: #22c55e;
+    color: #15803d;
+}
+
+.match-mid {
+    border-color: #f59e0b;
+    color: #b45309;
+}
+
+.match-low {
+    border-color: #ef4444;
+    color: #b91c1c;
+}
+
+.match-value {
+    font-size: 1.5rem;
+    font-weight: 800;
+    line-height: 1;
+}
+
+.match-label {
+    font-size: 0.65rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    opacity: 0.8;
+}
+
+.rank-badge {
+    width: 40px;
+    height: 40px;
+    background: var(--ujuzi-primary);
+    color: white;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    flex-shrink: 0;
+}
+
+.job-match-card {
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.job-match-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--ujuzi-shadow);
+}
+
+/* Action cards */
+.action-card {
+    background: #f8fafc;
+    border: 1px solid var(--ujuzi-border);
+    border-radius: var(--ujuzi-radius);
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.action-card:hover {
+    border-color: var(--ujuzi-accent);
+    box-shadow: var(--ujuzi-shadow);
+}
+
+/* Pathway */
+.pathway-steps {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.25rem;
+}
+
+.pathway-step {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+}
+
+.step-marker {
+    width: 24px;
+    height: 24px;
+    background: var(--ujuzi-primary);
+    color: white;
+    border-radius: 50%;
+    font-size: 0.7rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.step-label {
+    background: #eff6ff;
+    border: 1px solid var(--ujuzi-border);
+    padding: 0.25rem 0.6rem;
+    border-radius: 6px;
+    font-size: 0.85rem;
+}
+
+.step-arrow {
+    color: var(--ujuzi-accent);
+    font-size: 0.85rem;
+}
+
+/* Resume manager */
+.resume-profile-card {
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.resume-profile-card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--ujuzi-shadow);
+}
+
+/* Footer */
+.ujuzi-footer {
+    background: white;
+    border-top: 1px solid var(--ujuzi-border);
+}
+
+/* Page header */
+.page-header h1 {
+    color: var(--ujuzi-primary-dark);
+}
+
+.breadcrumb a {
+    color: var(--ujuzi-primary);
+    text-decoration: none;
+}
+
+.breadcrumb a:hover {
+    text-decoration: underline;
+}
+
+/* Form focus */
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--ujuzi-accent);
+    box-shadow: 0 0 0 0.2rem rgba(59, 130, 246, 0.25);
+}
+
+/* Loading state */
+.btn.loading {
+    pointer-events: none;
+    opacity: 0.75;
+}
+
+@media (max-width: 768px) {
+    .auth-card {
+        padding: 1.75rem;
+    }
+
+    .match-score-circle {
+        width: 80px;
+        height: 80px;
+    }
+
+    .match-value {
+        font-size: 1.2rem;
+    }
+}

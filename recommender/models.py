@@ -1,3 +1,4 @@
+from django.conf import settings
 from django.db import models
 import uuid
 
@@ -8,26 +9,36 @@ import uuid
 # ==========================================
 
 class JobSeeker(models.Model):
-    # user_id = models.CharField(max_length=255, primary_key=True)
     user_id = models.UUIDField(primary_key=True, default=uuid.uuid4, editable=False)
+    auth_user = models.OneToOneField(
+        settings.AUTH_USER_MODEL,
+        on_delete=models.CASCADE,
+        related_name='job_seeker',
+        null=True,
+        blank=True,
+    )
     email = models.EmailField(unique=True)
     first_name = models.CharField(max_length=150)
     last_name = models.CharField(max_length=150)
-    # current_session_id = models.CharField(max_length=255, null=True, blank=True)
-    # password_hash = models.CharField(max_length=255)
 
     def __str__(self):
         return f"{self.first_name} {self.last_name} ({self.email})"
 
 class Resume(models.Model):
-    # resume_id = models.CharField(max_length=255, primary_key=True)
     resume_id = models.UUIDField(primary_key=True, default=uuid.uuid4, editable=False)
     user = models.ForeignKey(JobSeeker, on_delete=models.CASCADE, related_name='resumes')
     profile_title = models.CharField(max_length=255)
-    # upload_date = models.DateTimeField(auto_now_add=True)
+    scanned_at = models.DateTimeField(null=True, blank=True)
+    explicit_skill_count = models.PositiveIntegerField(default=0)
+    inferred_skill_count = models.PositiveIntegerField(default=0)
+    cv_snippet = models.CharField(max_length=300, blank=True, default='')
 
     def __str__(self):
         return f"{self.profile_title} - {self.user.email}"
+
+    @property
+    def total_skill_count(self):
+        return self.explicit_skill_count + self.inferred_skill_count
 
 
 # ==========================================

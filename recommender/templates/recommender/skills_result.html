@@ -1,0 +1,93 @@
+{% extends 'recommender/base.html' %}
+
+{% block title %}Skills Profile — Ujuzi{% endblock %}
+
+{% block content %}
+<div class="page-header mb-4">
+    <nav aria-label="breadcrumb">
+        <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a href="{% url 'dashboard' %}">Dashboard</a></li>
+            <li class="breadcrumb-item active">Skills Profile</li>
+        </ol>
+    </nav>
+    <h1 class="fw-bold">{{ resume.profile_title }}</h1>
+    <p class="text-muted mb-0">
+        Auto-saved profile &middot; Scanned {{ resume.scanned_at|date:"M d, Y H:i" }}
+    </p>
+</div>
+
+<div class="row g-4 mb-4">
+    <div class="col-md-6">
+        <div class="card ujuzi-card shadow-sm h-100">
+            <div class="card-header ujuzi-card-header d-flex justify-content-between align-items-center">
+                <h5 class="mb-0"><i class="bi bi-check-circle me-2"></i>Explicit Skills</h5>
+                <span class="badge bg-primary">{{ explicit_skills|length }}</span>
+            </div>
+            <div class="card-body">
+                <p class="small text-muted mb-3">Extracted directly from your resume by NLP.</p>
+                {% if explicit_skills %}
+                <div class="skill-cloud">
+                    {% for skill in explicit_skills %}
+                    <span class="skill-badge skill-explicit">{{ skill.label }}</span>
+                    {% endfor %}
+                </div>
+                {% else %}
+                <p class="text-muted mb-0">No explicit skills found.</p>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-6">
+        <div class="card ujuzi-card shadow-sm h-100">
+            <div class="card-header ujuzi-card-header d-flex justify-content-between align-items-center">
+                <h5 class="mb-0"><i class="bi bi-diagram-3 me-2"></i>Implicit Skills</h5>
+                <span class="badge bg-info text-dark">{{ implicit_skills|length }}</span>
+            </div>
+            <div class="card-body">
+                <p class="small text-muted mb-3">Inferred by the skill expansion module via the ESCO graph.</p>
+                {% if implicit_skills %}
+                <div class="skill-cloud">
+                    {% for skill in implicit_skills %}
+                    <span class="skill-badge skill-implicit">{{ skill.label }}</span>
+                    {% endfor %}
+                </div>
+                {% else %}
+                <p class="text-muted mb-0">No implicit skills inferred.</p>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="card ujuzi-card shadow-sm">
+    <div class="card-header ujuzi-card-header">
+        <h5 class="mb-0"><i class="bi bi-signpost-split me-2"></i>What's Next?</h5>
+    </div>
+    <div class="card-body">
+        <p class="text-muted">Your expanded skill profile is saved. Choose how you'd like to explore career opportunities.</p>
+        <div class="row g-3">
+            <div class="col-md-6">
+                <div class="action-card p-4 h-100">
+                    <i class="bi bi-compass text-primary fs-2 mb-3 d-block"></i>
+                    <h5>Explore Jobs</h5>
+                    <p class="text-muted small">See your top 5 job matches with match percentages and missing skills.</p>
+                    <a href="{% url 'explore_jobs' resume_id=resume.resume_id %}" class="btn btn-primary">
+                        <i class="bi bi-stars me-1"></i>Explore Top Matches
+                    </a>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="action-card p-4 h-100">
+                    <i class="bi bi-bullseye text-primary fs-2 mb-3 d-block"></i>
+                    <h5>Discover Jobs</h5>
+                    <p class="text-muted small">Pick a specific role and get your match score plus an upskilling pathway.</p>
+                    <a href="{% url 'discover_jobs' resume_id=resume.resume_id %}" class="btn btn-outline-primary">
+                        <i class="bi bi-search me-1"></i>Discover a Role
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

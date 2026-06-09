@@ -1,0 +1,137 @@
+{% extends 'recommender/base.html' %}
+
+{% block title %}Discover Jobs — Ujuzi{% endblock %}
+
+{% block content %}
+<div class="page-header mb-4">
+    <nav aria-label="breadcrumb">
+        <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a href="{% url 'dashboard' %}">Dashboard</a></li>
+            <li class="breadcrumb-item"><a href="{% url 'skills_result' resume_id=resume.resume_id %}">Skills</a></li>
+            <li class="breadcrumb-item active">Discover Jobs</li>
+        </ol>
+    </nav>
+    <h1 class="fw-bold">Discover a Role</h1>
+    <p class="text-muted mb-0">Select a job to evaluate your fit and get an upskilling pathway.</p>
+</div>
+
+<div class="card ujuzi-card shadow-sm mb-4">
+    <div class="card-body">
+        <form method="get" class="row g-3 align-items-end" id="discoverForm">
+            <div class="col-md-9">
+                <label class="form-label fw-semibold" for="jobSelect">Choose a Job</label>
+                <select name="job" id="jobSelect" class="form-select form-select-lg" required>
+                    <option value="">— Select an occupation —</option>
+                    {% for job in available_jobs %}
+                    <option value="{{ job.occupation_uri }}" {% if job.occupation_uri == selected_job_uri %}selected{% endif %}>
+                        {{ job.job_title }}
+                    </option>
+                    {% endfor %}
+                </select>
+            </div>
+            <div class="col-md-3">
+                <button type="submit" class="btn btn-primary btn-lg w-100">
+                    <i class="bi bi-graph-up me-1"></i>Evaluate
+                </button>
+            </div>
+        </form>
+    </div>
+</div>
+
+{% if evaluation %}
+<div class="row g-4">
+    <div class="col-lg-4">
+        <div class="card ujuzi-card shadow-sm text-center h-100">
+            <div class="card-body py-4">
+                <h6 class="text-muted text-uppercase small mb-3">Match Score</h6>
+                <div class="match-score-circle mx-auto mb-3
+                    {% if evaluation.match_score >= 75 %}match-high
+                    {% elif evaluation.match_score >= 50 %}match-mid
+                    {% else %}match-low{% endif %}">
+                    <span class="match-value">{{ evaluation.match_score }}%</span>
+                    <span class="match-label">Match</span>
+                </div>
+                <h5 class="fw-bold">{{ evaluation.job_title }}</h5>
+                <p class="text-muted small mb-0">
+                    {{ evaluation.matched_count }}/{{ evaluation.total_required }} skills matched
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-lg-8">
+        <div class="card ujuzi-card shadow-sm h-100">
+            <div class="card-header ujuzi-card-header">
+                <h5 class="mb-0"><i class="bi bi-exclamation-triangle me-2"></i>Missing Skills</h5>
+            </div>
+            <div class="card-body">
+                {% if evaluation.missing_skills %}
+                <div class="skill-cloud">
+                    {% for skill in evaluation.missing_skills %}
+                    <span class="skill-badge skill-missing">{{ skill.label }}</span>
+                    {% endfor %}
+                </div>
+                {% else %}
+                <div class="text-center py-3">
+                    <i class="bi bi-check-circle-fill text-success fs-1"></i>
+                    <p class="text-muted mt-2 mb-0">You have all essential skills for this role!</p>
+                </div>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+</div>
+
+{% if learning_paths %}
+<div class="card ujuzi-card shadow-sm mt-4">
+    <div class="card-header ujuzi-card-header">
+        <h5 class="mb-0"><i class="bi bi-signpost-2 me-2"></i>Upskilling Pathway</h5>
+    </div>
+    <div class="card-body">
+        <p class="text-muted small mb-4">
+            Stepping-stone skills to bridge each gap, ordered by lowest cognitive cost.
+        </p>
+
+        {% for path in learning_paths %}
+        <div class="pathway-item mb-4 {% if not forloop.last %}border-bottom pb-4{% endif %}">
+            <div class="d-flex justify-content-between align-items-start mb-2">
+                <h6 class="fw-bold text-primary mb-0">
+                    <i class="bi bi-flag me-1"></i>Target: {{ path.target_label }}
+                </h6>
+                <span class="badge {% if path.status == 'Path Found' %}bg-success{% else %}bg-warning text-dark{% endif %}">
+                    {{ path.status }}
+                </span>
+            </div>
+
+            {% if path.stepping_stones %}
+            <div class="pathway-steps">
+                {% for stone in path.stepping_stones %}
+                <div class="pathway-step">
+                    <div class="step-marker">{{ forloop.counter }}</div>
+                    <span class="step-label">{{ stone.label }}</span>
+                    {% if not forloop.last %}
+                    <i class="bi bi-arrow-right step-arrow"></i>
+                    {% endif %}
+                </div>
+                {% endfor %}
+            </div>
+            <p class="small text-muted mb-0 mt-2">
+                Cognitive cost: <strong>{{ path.total_cognitive_cost }}</strong>
+            </p>
+            {% else %}
+            <p class="text-muted small mb-0">No pathway available for this skill.</p>
+            {% endif %}
+        </div>
+        {% endfor %}
+    </div>
+</div>
+{% endif %}
+{% endif %}
+
+<div class="mt-4">
+    <a href="{% url 'explore_jobs' resume_id=resume.resume_id %}" class="btn btn-outline-primary">
+        <i class="bi bi-compass me-1"></i>Explore Top Matches
+    </a>
+    <a href="{% url 'skills_result' resume_id=resume.resume_id %}" class="btn btn-link">Back to Skills</a>
+</div>
+{% endblock %}
