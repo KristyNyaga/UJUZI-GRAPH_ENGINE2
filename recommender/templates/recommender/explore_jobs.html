@@ -1,0 +1,88 @@
+{% extends 'recommender/base.html' %}
+{% load static %}
+
+{% block title %}Top Job Matches — Ujuzi{% endblock %}
+
+{% block extra_head %}
+<link href="{% static 'recommender/css/career-flow.css' %}" rel="stylesheet">
+{% endblock %}
+
+{% block content %}
+<div class="career-flow-page">
+  <div class="career-flow-topnav">
+    <div class="career-flow-brand">
+      <div class="career-flow-brand-mark">u</div>
+      <div>
+        <div class="career-flow-brand-title">ujuzi</div>
+        <div class="career-flow-brand-sub">career intelligence</div>
+      </div>
+    </div>
+    <nav class="career-flow-tabs">
+      <a href="/nlpengine/" class="career-flow-tab"><span class="career-flow-tab-num">01</span> CV Pipeline</a>
+      <a href="{% url 'recommender:explore_jobs' resume_id=resume.resume_id %}" class="career-flow-tab active"><span class="career-flow-tab-num">02</span> Explore Matches</a>
+      <a href="{% url 'recommender:discover_jobs' resume_id=resume.resume_id %}" class="career-flow-tab"><span class="career-flow-tab-num">03</span> Discover Role</a>
+    </nav>
+  </div>
+
+  <div class="career-flow-hero">
+    <h1>Top Job Matches</h1>
+    <p>
+      Your best-fitting roles based on {{ resume.user.first_name }} {{ resume.user.last_name }}'s skill profile
+      &middot; {{ resume.total_skill_count }} skill{{ resume.total_skill_count|pluralize }} extracted
+    </p>
+  </div>
+
+  {% if jobs %}
+    {% for job in jobs %}
+    <article class="career-flow-card job-match-card-dark">
+      <div>
+        <div class="job-rank-badge">#{{ forloop.counter }}</div>
+        <h2 class="job-match-title">{{ job.job_title }}</h2>
+        <p class="job-match-stats">
+          {{ job.matched_count }} of {{ job.total_required }} essential skills matched
+          &middot; {{ job.missing_count }} gap{{ job.missing_count|pluralize }}
+        </p>
+        <div class="skill-cloud">
+          {% if job.missing_skills %}
+            <span class="text-muted small me-1">Gaps:</span>
+            {% for skill in job.missing_skills %}
+            <span class="skill-badge skill-missing">{{ skill.label }}</span>
+            {% endfor %}
+          {% else %}
+            <span class="skill-badge skill-explicit">Full match — no gaps</span>
+          {% endif %}
+        </div>
+      </div>
+      <div class="job-match-aside">
+        <div class="donut-wrap" aria-label="{{ job.match_score|floatformat:0 }} percent match">
+          <div class="donut-ring" style="--donut-gradient: conic-gradient({% if job.match_score >= 75 %}#22c55e{% elif job.match_score >= 50 %}#f59e0b{% else %}#ef4444{% endif %} 0deg {{ job.match_score|floatformat:0 }}%, #e2e8f0 {{ job.match_score|floatformat:0 }}% 360deg);">
+            <div class="donut-hole">
+              <span class="donut-pct">{{ job.match_score|floatformat:0 }}%</span>
+              <span class="donut-label">Match</span>
+            </div>
+          </div>
+        </div>
+        <a href="{% url 'recommender:discover_jobs' resume_id=resume.resume_id %}?job={{ job.job_uri|urlencode }}"
+           class="pathway-link">
+          <i class="bi bi-lightning-charge-fill"></i> Discover Pathway &gt;
+        </a>
+      </div>
+    </article>
+    {% endfor %}
+  {% else %}
+    <div class="career-flow-card text-center py-5 text-muted">
+      <i class="bi bi-search display-4 d-block mb-3 opacity-50"></i>
+      <p class="mb-0">No job matches found. Ensure your skill profile has been expanded.</p>
+    </div>
+  {% endif %}
+
+  <div class="career-flow-actions">
+    <a href="{% url 'recommender:discover_jobs' resume_id=resume.resume_id %}" class="btn-career-action btn-career-action-primary">
+      <i class="bi bi-lightning-charge-fill"></i> Discover a Specific Role
+    </a>
+    <a href="/nlpengine/" class="btn-career-action">
+      <i class="bi bi-arrow-left"></i> Back to CV Pipeline
+    </a>
+  </div>
+</div>
+{% endblock %}

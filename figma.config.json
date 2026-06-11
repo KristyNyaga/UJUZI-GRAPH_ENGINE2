@@ -1,0 +1,7 @@
+{
+  "codeConnect": {
+    "include": ["recommender/figma/**/*.figma.html"],
+    "label": "MyUjuziGraph Career UI"
+  },
+  "documentationUrl": "https://github.com/figma/code-connect"
+}

@@ -1,0 +1,1022 @@
+{
+  "layer2_summary": {
+    "explicit": 43,
+    "implicit": 7,
+    "bert_method": "PhraseMatcher (40) + BERT-NER (active) + SBERT (3) \u2014 taxonomy grounded",
+    "implicit_method": "Rules (7) on redacted experience text"
+  },
+  "explicit_skills": [
+    {
+      "skill_id": "SKL-257A70E8",
+      "skill_name": "AWS",
+      "type": "Explicit",
+      "extraction": "PhraseMatcher-Vocabulary-Match",
+      "category": "Cloud",
+      "matched_token": "AWS",
+      "confidence": 0.94
+    },
+    {
+      "skill_id": "SKL-E618B86E",
+      "skill_name": "Agile",
+      "type": "Explicit",
+      "extraction": "PhraseMatcher-Vocabulary-Match",
+      "category": "management and administration",
+      "matched_token": "Agile",
+      "confidence": 0.9
+    },
+    {
+      "skill_id": "SKL-739785DE",
+      "skill_name": "CI/CD",
+      "type": "Explicit",
+      "extraction": "PhraseMatcher-Vocabulary-Match",
+      "category": "DevOps",
+      "matched_token": "CI/CD",
+      "confidence": 0.94
+    },
+    {
+      "skill_id": "SKL-EF7A4C85",
+      "skill_name": "Collaboration",
+      "type": "Explicit",
+      "extraction": "PhraseMatcher-Vocabulary-Match",
+      "category": "Soft Skills",
+      "matched_token": "cross-functional",
+      "confidence": 0.88
+    },
+    {
+      "skill_id": "SKL-075337DB",
+      "skill_name": "DevOps",
+      "type": "Explicit",
+      "extraction": "SBERT-Semantic-Match",
+      "category": "ICT project management methodologies",
+      "matched_token": "Results-driven Senior Software Engineer with 5+ years delivering scalable",
+      "confidence": 0.42
+    },
+    {
+      "skill_id": "SKL-20E0C9C8",
+      "skill_name": "Django",
+      "type": "Explicit",
+      "extraction": "PhraseMatcher-Vocabulary-Match",
+      "category": "Web Frameworks",
+      "matched_token": "Django",
+      "confidence": 0.94
+    },
+    {
+      "skill_id": "SKL-51A890C6",
+      "skill_name": "Docker",
+      "type": "Explicit",
+      "extraction": "PhraseMatcher-Vocabulary-Match",
+      "category": "DevOps",
+      "matched_token": "Docker",
+      "confidence": 0.94
+    },
+    {
+      "skill_id": "SKL-BE73D67A",
+      "skill_name": "Elasticsearch",
+      "type": "Explicit",
+      "extraction": "PhraseMatcher-Vocabulary-Match",
+      "category": "Databases",
+      "matched_token": "Elasticsearch",
+      "confidence": 0.94
+    },
+    {
+      "skill_id": "SKL-824A507A",
+      "skill_name": "FastAPI",
+      "type": "Explicit",
+      "extraction": "PhraseMatcher-Vocabulary-Match",
+      "category": "Web Frameworks",
+      "matched_token": "FastAPI",
+      "confidence": 0.94
+    },
+    {
+      "skill_id": "SKL-61B58D49",
+      "skill_name": "Firebase",
+      "type": "Explicit",
+      "extraction": "PhraseMatcher-Vocabulary-Match",
+      "category": "Databases",
+      "matched_token": "Firebase",
+      "confidence": 0.94
+    },
+    {
+      "skill_id": "SKL-AC6757C3",
+      "skill_name": "Flutter",
+      "type": "Explicit",
+      "extraction": "PhraseMatcher-Vocabulary-Match",
+      "category": "Mobile",
+      "matched_token": "Flutter",
+      "confidence": 0.94
+    },
+    {
+      "skill_id": "SKL-C6BD2FEB",
+      "skill_name": "GCP",
+      "type": "Explicit",
+      "extraction": "PhraseMatcher-Vocabulary-Match",
+      "category": "Cloud",
+      "matched_token": "GCP",
+      "confidence": 0.94
+    },
+    {
+      "skill_id": "SKL-1A71E1F0",
+      "skill_name": "Git",
+      "type": "Explicit",
+      "extraction": "PhraseMatcher-Vocabulary-Match",
+      "category": "software and applications development and analysis",
+      "matched_token": "Git",
+      "confidence": 0.94
+    },
+    {
+      "skill_id": "SKL-E44715B4",
+      "skill_name": "Go",
+      "type": "Explicit",
+      "extraction": "PhraseMatcher-Vocabulary-Match",
+      "category": "Programming Languages",
+      "matched_token": "Go",
+      "confidence": 0.94
+    },
+    {
+      "skill_id": "SKL-49212EC4",
+      "skill_name": "GraphQL",
+      "type": "Explicit",
+      "extraction": "PhraseMatcher-Vocabulary-Match",
+      "category": "Architecture",
+      "matched_token": "GraphQL",
+      "confidence": 0.94
+    },
+    {
+      "skill_id": "SKL-7F9F2D0E",
+      "skill_name": "JavaScript",
+      "type": "Explicit",
+      "extraction": "PhraseMatcher-Vocabulary-Match",
+      "category": "computer programming",
+      "matched_token": "JavaScript",
+      "confidence": 0.94
+    },
+    {
+      "skill_id": "SKL-B96CD042",
+      "skill_name": "Kubernetes",
+      "type": "Explicit",
+      "extraction": "PhraseMatcher-Vocabulary-Match",
+      "category": "DevOps",
+      "matched_token": "Kubernetes",
+      "confidence": 0.94
+    },
+    {
+      "skill_id": "SKL-DA488FDB",
+      "skill_name": "Linux",
+      "type": "Explicit",
+      "extraction": "PhraseMatcher-Vocabulary-Match",
+      "category": "Systems",
+      "matched_token": "Linux",
+      "confidence": 0.94
+    },
+    {
+      "skill_id": "SKL-273BC84D",
+      "skill_name": "M-Pesa",
+      "type": "Explicit",
+      "extraction": "PhraseMatcher-Vocabulary-Match",
+      "category": "Fintech",
+      "matched_token": "M-Pesa",
+      "confidence": 0.9
+    },
+    {
+      "skill_id": "SKL-883D46C7",
+      "skill_name": "Machine Learning",
+      "type": "Explicit",
+      "extraction": "PhraseMatcher-Vocabulary-Match",
+      "category": "principles of artificial intelligence",
+      "matched_token": "Machine Learning",
+      "confidence": 0.97
+    },
+    {
+      "skill_id": "SKL-5589D951",
+      "skill_name": "Mentorship",
+      "type": "Explicit",
+      "extraction": "SBERT-Semantic-Match",
+      "category": "supporting others",
+      "matched_token": "Results-driven Senior Software Engineer with 5+ years delivering scalable",
+      "confidence": 0.5
+    },
+    {
+      "skill_id": "SKL-A2A5F500",
+      "skill_name": "Microservices",
+      "type": "Explicit",
+      "extraction": "PhraseMatcher-Vocabulary-Match",
+      "category": "Architecture",
+      "matched_token": "Microservices",
+      "confidence": 0.94
+    },
+    {
+      "skill_id": "SKL-477696C4",
+      "skill_name": "Mobile Development",
+      "type": "Explicit",
+      "extraction": "PhraseMatcher-Vocabulary-Match",
+      "category": "Mobile",
+      "matched_token": "Play Store",
+      "confidence": 0.91
+    },
+    {
+      "skill_id": "SKL-0D9AC7A5",
+      "skill_name": "MongoDB",
+      "type": "Explicit",
+      "extraction": "PhraseMatcher-Vocabulary-Match",
+      "category": "Databases",
+      "matched_token": "MongoDB",
+      "confidence": 0.94
+    },
+    {
+      "skill_id": "SKL-01369DC2",
+      "skill_name": "MySQL",
+      "type": "Explicit",
+      "extraction": "PhraseMatcher-Vocabulary-Match",
+      "category": "database management systems",
+      "matched_token": "MySQL",
+      "confidence": 0.9
+    },
+    {
+      "skill_id": "SKL-DBB0DE43",
+      "skill_name": "Natural Language Processing",
+      "type": "Explicit",
+      "extraction": "PhraseMatcher-Vocabulary-Match",
+      "category": "language acquisition",
+      "matched_token": "NLP",
+      "confidence": 0.92
+    },
+    {
+      "skill_id": "SKL-5A79261B",
+      "skill_name": "Node.js",
+      "type": "Explicit",
+      "extraction": "PhraseMatcher-Vocabulary-Match",
+      "category": "Web Frameworks",
+      "matched_token": "Node.js",
+      "confidence": 0.94
+    },
+    {
+      "skill_id": "SKL-1DC3B076",
+      "skill_name": "PHP",
+      "type": "Explicit",
+      "extraction": "PhraseMatcher-Vocabulary-Match",
+      "category": "computer programming",
+      "matched_token": "PHP",
+      "confidence": 0.9
+    },
+    {
+      "skill_id": "SKL-B03EDD9A",
+      "skill_name": "PostgreSQL",
+      "type": "Explicit",
+      "extraction": "PhraseMatcher-Vocabulary-Match",
+      "category": "database management systems",
+      "matched_token": "PostgreSQL",
+      "confidence": 0.94
+    },
+    {
+      "skill_id": "SKL-CFEF6E42",
+      "skill_name": "Python",
+      "type": "Explicit",
+      "extraction": "PhraseMatcher-Vocabulary-Match",
+      "category": "computer programming",
+      "matched_token": "Python",
+      "confidence": 0.94
+    },
+    {
+      "skill_id": "SKL-4FFDDDA5",
+      "skill_name": "REST API",
+      "type": "Explicit",
+      "extraction": "PhraseMatcher-Vocabulary-Match",
+      "category": "Architecture",
+      "matched_token": "REST API",
+      "confidence": 0.97
+    },
+    {
+      "skill_id": "SKL-EED3DEAE",
+      "skill_name": "React",
+      "type": "Explicit",
+      "extraction": "PhraseMatcher-Vocabulary-Match",
+      "category": "Web Frameworks",
+      "matched_token": "React",
+      "confidence": 0.94
+    },
+    {
+      "skill_id": "SKL-ABC586C0",
+      "skill_name": "React Native",
+      "type": "Explicit",
+      "extraction": "PhraseMatcher-Vocabulary-Match",
+      "category": "Mobile",
+      "matched_token": "React Native",
+      "confidence": 0.97
+    },
+    {
+      "skill_id": "SKL-8D2C5E74",
+      "skill_name": "Redis",
+      "type": "Explicit",
+      "extraction": "PhraseMatcher-Vocabulary-Match",
+      "category": "Databases",
+      "matched_token": "Redis",
+      "confidence": 0.94
+    },
+    {
+      "skill_id": "SKL-AE977D18",
+      "skill_name": "SQL",
+      "type": "Explicit",
+      "extraction": "PhraseMatcher-Vocabulary-Match",
+      "category": "query languages",
+      "matched_token": "SQL",
+      "confidence": 0.94
+    },
+    {
+      "skill_id": "SKL-AD9591EA",
+      "skill_name": "Scikit-learn",
+      "type": "Explicit",
+      "extraction": "PhraseMatcher-Vocabulary-Match",
+      "category": "Machine Learning",
+      "matched_token": "Scikit-learn",
+      "confidence": 0.94
+    },
+    {
+      "skill_id": "SKL-92EAFA24",
+      "skill_name": "Scrum",
+      "type": "Explicit",
+      "extraction": "PhraseMatcher-Vocabulary-Match",
+      "category": "management and administration",
+      "matched_token": "Scrum",
+      "confidence": 0.9
+    },
+    {
+      "skill_id": "SKL-8161395B",
+      "skill_name": "Terraform",
+      "type": "Explicit",
+      "extraction": "PhraseMatcher-Vocabulary-Match",
+      "category": "DevOps",
+      "matched_token": "Terraform",
+      "confidence": 0.94
+    },
+    {
+      "skill_id": "SKL-63E3355B",
+      "skill_name": "TypeScript",
+      "type": "Explicit",
+      "extraction": "PhraseMatcher-Vocabulary-Match",
+      "category": "computer programming",
+      "matched_token": "TypeScript",
+      "confidence": 0.94
+    },
+    {
+      "skill_id": "SKL-5667CF6F",
+      "skill_name": "computer vision",
+      "type": "Explicit",
+      "extraction": "PhraseMatcher-Vocabulary-Match",
+      "category": "information and communication technologies not elsewhere classified",
+      "matched_token": "TensorFlow",
+      "confidence": 0.92
+    },
+    {
+      "skill_id": "SKL-E145DC76",
+      "skill_name": "lead others",
+      "type": "Explicit",
+      "extraction": "PhraseMatcher-Vocabulary-Match",
+      "category": "leading others",
+      "matched_token": "Lead",
+      "confidence": 0.88
+    },
+    {
+      "skill_id": "SKL-3E6BB559",
+      "skill_name": "think creatively",
+      "type": "Explicit",
+      "extraction": "PhraseMatcher-Vocabulary-Match",
+      "category": "thinking creatively and innovatively",
+      "matched_token": "design",
+      "confidence": 0.88
+    },
+    {
+      "skill_id": "SKL-32D605EE",
+      "skill_name": "work efficiently",
+      "type": "Explicit",
+      "extraction": "SBERT-Semantic-Match",
+      "category": "working efficiently",
+      "matched_token": "infrastructure costs by 35%",
+      "confidence": 0.4
+    }
+  ],
+  "implicit_skills": [
+    {
+      "skill_id": "SKL-02DB4D28",
+      "skill_name": "Leadership",
+      "type": "Implicit",
+      "extraction": "Contextual-Rule-Inference",
+      "category": "leading others",
+      "matched_token": "Led cross-functional team",
+      "confidence": 0.72
+    },
+    {
+      "skill_id": "SKL-AA6F82C5",
+      "skill_name": "Team Management",
+      "type": "Implicit",
+      "extraction": "Contextual-Rule-Inference",
+      "category": "leading others",
+      "matched_token": "Led cross-functional team",
+      "confidence": 0.81
+    },
+    {
+      "skill_id": "SKL-D5174DF4",
+      "skill_name": "data engineering",
+      "type": "Implicit",
+      "extraction": "Contextual-Rule-Inference",
+      "category": "computer use",
+      "matched_token": "ETL",
+      "confidence": 0.82
+    },
+    {
+      "skill_id": "SKL-A0BA1955",
+      "skill_name": "cyber security",
+      "type": "Implicit",
+      "extraction": "Contextual-Rule-Inference",
+      "category": "military and defence",
+      "matched_token": "CBK compliance",
+      "confidence": 0.73
+    },
+    {
+      "skill_id": "SKL-402FF660",
+      "skill_name": "Backend Development",
+      "type": "Implicit",
+      "extraction": "Contextual-Rule-Inference",
+      "category": "Architecture",
+      "matched_token": "fintech",
+      "confidence": 0.73
+    },
+    {
+      "skill_id": "SKL-1403FD5A",
+      "skill_name": "PesaLink",
+      "type": "Implicit",
+      "extraction": "Contextual-Rule-Inference",
+      "category": "Fintech",
+      "matched_token": "fintech",
+      "confidence": 0.8
+    },
+    {
+      "skill_id": "SKL-FD5A0426",
+      "skill_name": "system design",
+      "type": "Implicit",
+      "extraction": "Contextual-Rule-Inference",
+      "category": "software and applications development and analysis",
+      "matched_token": "real-time mobile banking \n  platform",
+      "confidence": 0.79
+    }
+  ],
+  "normalized_sample": [
+    {
+      "skill_id": "SKL-257A70E8",
+      "skill_name": "AWS",
+      "type": "Explicit",
+      "extraction": "PhraseMatcher-Vocabulary-Match",
+      "category": "Cloud",
+      "matched_token": "AWS",
+      "confidence": 0.94,
+      "esco_uri": null,
+      "source": "ujuzi_local",
+      "close_match_esco_uri": "http://data.europa.eu/esco/skill/38716afc-a93b-44ab-96cc-2ecf67edcf32",
+      "close_match_label": "do cloud refactoring",
+      "close_match_score": 0.6032,
+      "matching_uri": "http://data.europa.eu/esco/skill/38716afc-a93b-44ab-96cc-2ecf67edcf32",
+      "match_type": "close_match",
+      "normalized": true,
+      "normalization_ts": "2026-06-09T23:01:59.732750Z"
+    },
+    {
+      "skill_id": "SKL-E618B86E",
+      "skill_name": "Agile",
+      "type": "Explicit",
+      "extraction": "PhraseMatcher-Vocabulary-Match",
+      "category": "management and administration",
+      "matched_token": "Agile",
+      "confidence": 0.9,
+      "esco_uri": "http://data.europa.eu/esco/skill/bec4359e-cb92-468f-a997-8fb28e32fba9",
+      "source": "ujuzi_bridge",
+      "close_match_esco_uri": null,
+      "close_match_label": null,
+      "close_match_score": null,
+      "matching_uri": "http://data.europa.eu/esco/skill/bec4359e-cb92-468f-a997-8fb28e32fba9",
+      "match_type": "esco",
+      "normalized": true,
+      "normalization_ts": "2026-06-09T23:01:59.732750Z"
+    },
+    {
+      "skill_id": "SKL-739785DE",
+      "skill_name": "CI/CD",
+      "type": "Explicit",
+      "extraction": "PhraseMatcher-Vocabulary-Match",
+      "category": "DevOps",
+      "matched_token": "CI/CD",
+      "confidence": 0.94,
+      "esco_uri": null,
+      "source": "ujuzi_local",
+      "close_match_esco_uri": "http://data.europa.eu/esco/skill/ce8ae6ca-61d8-4174-b457-641de96cbff4",
+      "close_match_label": "automate cloud tasks",
+      "close_match_score": 0.5485,
+      "matching_uri": "http://data.europa.eu/esco/skill/ce8ae6ca-61d8-4174-b457-641de96cbff4",
+      "match_type": "close_match",
+      "normalized": true,
+      "normalization_ts": "2026-06-09T23:01:59.732750Z"
+    },
+    {
+      "skill_id": "SKL-EF7A4C85",
+      "skill_name": "Collaboration",
+      "type": "Explicit",
+      "extraction": "PhraseMatcher-Vocabulary-Match",
+      "category": "Soft Skills",
+      "matched_token": "cross-functional",
+      "confidence": 0.88,
+      "esco_uri": null,
+      "source": "ujuzi_local",
+      "close_match_esco_uri": "http://data.europa.eu/esco/skill/60c78287-22eb-4103-9c8c-28deaa460da0",
+      "close_match_label": "work in teams",
+      "close_match_score": 0.6584,
+      "matching_uri": "http://data.europa.eu/esco/skill/60c78287-22eb-4103-9c8c-28deaa460da0",
+      "match_type": "close_match",
+      "normalized": true,
+      "normalization_ts": "2026-06-09T23:01:59.732750Z"
+    },
+    {
+      "skill_id": "SKL-075337DB",
+      "skill_name": "DevOps",
+      "type": "Explicit",
+      "extraction": "SBERT-Semantic-Match",
+      "category": "ICT project management methodologies",
+      "matched_token": "Results-driven Senior Software Engineer with 5+ years delivering scalable",
+      "confidence": 0.42,
+      "esco_uri": "http://data.europa.eu/esco/skill/f0de4973-0a70-4644-8fd4-3a97080476f4",
+      "source": "esco",
+      "close_match_esco_uri": null,
+      "close_match_label": null,
+      "close_match_score": null,
+      "matching_uri": "http://data.europa.eu/esco/skill/f0de4973-0a70-4644-8fd4-3a97080476f4",
+      "match_type": "esco",
+      "normalized": true,
+      "normalization_ts": "2026-06-09T23:01:59.732750Z"
+    },
+    {
+      "skill_id": "SKL-20E0C9C8",
+      "skill_name": "Django",
+      "type": "Explicit",
+      "extraction": "PhraseMatcher-Vocabulary-Match",
+      "category": "Web Frameworks",
+      "matched_token": "Django",
+      "confidence": 0.94,
+      "esco_uri": null,
+      "source": "ujuzi_local",
+      "close_match_esco_uri": "http://data.europa.eu/esco/skill/8c88d336-c249-4537-b26e-d679a85c4b9b",
+      "close_match_label": "Ajax Framework",
+      "close_match_score": 0.5545,
+      "matching_uri": "http://data.europa.eu/esco/skill/8c88d336-c249-4537-b26e-d679a85c4b9b",
+      "match_type": "close_match",
+      "normalized": true,
+      "normalization_ts": "2026-06-09T23:01:59.732750Z"
+    },
+    {
+      "skill_id": "SKL-51A890C6",
+      "skill_name": "Docker",
+      "type": "Explicit",
+      "extraction": "PhraseMatcher-Vocabulary-Match",
+      "category": "DevOps",
+      "matched_token": "Docker",
+      "confidence": 0.94,
+      "esco_uri": null,
+      "source": "ujuzi_local",
+      "close_match_esco_uri": "http://data.europa.eu/esco/skill/ce8ae6ca-61d8-4174-b457-641de96cbff4",
+      "close_match_label": "automate cloud tasks",
+      "close_match_score": 0.5998,
+      "matching_uri": "http://data.europa.eu/esco/skill/ce8ae6ca-61d8-4174-b457-641de96cbff4",
+      "match_type": "close_match",
+      "normalized": true,
+      "normalization_ts": "2026-06-09T23:01:59.732750Z"
+    },
+    {
+      "skill_id": "SKL-BE73D67A",
+      "skill_name": "Elasticsearch",
+      "type": "Explicit",
+      "extraction": "PhraseMatcher-Vocabulary-Match",
+      "category": "Databases",
+      "matched_token": "Elasticsearch",
+      "confidence": 0.94,
+      "esco_uri": null,
+      "source": "ujuzi_local",
+      "close_match_esco_uri": "http://data.europa.eu/esco/skill/ab1e97ed-2319-4293-a8b7-072d2648822f",
+      "close_match_label": "database management systems",
+      "close_match_score": 0.5614,
+      "matching_uri": "http://data.europa.eu/esco/skill/ab1e97ed-2319-4293-a8b7-072d2648822f",
+      "match_type": "close_match",
+      "normalized": true,
+      "normalization_ts": "2026-06-09T23:01:59.732750Z"
+    },
+    {
+      "skill_id": "SKL-824A507A",
+      "skill_name": "FastAPI",
+      "type": "Explicit",
+      "extraction": "PhraseMatcher-Vocabulary-Match",
+      "category": "Web Frameworks",
+      "matched_token": "FastAPI",
+      "confidence": 0.94,
+      "esco_uri": null,
+      "source": "ujuzi_local",
+      "close_match_esco_uri": "http://data.europa.eu/esco/skill/8c88d336-c249-4537-b26e-d679a85c4b9b",
+      "close_match_label": "Ajax Framework",
+      "close_match_score": 0.5272,
+      "matching_uri": "http://data.europa.eu/esco/skill/8c88d336-c249-4537-b26e-d679a85c4b9b",
+      "match_type": "close_match",
+      "normalized": true,
+      "normalization_ts": "2026-06-09T23:01:59.732750Z"
+    },
+    {
+      "skill_id": "SKL-61B58D49",
+      "skill_name": "Firebase",
+      "type": "Explicit",
+      "extraction": "PhraseMatcher-Vocabulary-Match",
+      "category": "Databases",
+      "matched_token": "Firebase",
+      "confidence": 0.94,
+      "esco_uri": null,
+      "source": "ujuzi_local",
+      "close_match_esco_uri": "http://data.europa.eu/esco/skill/ab1e97ed-2319-4293-a8b7-072d2648822f",
+      "close_match_label": "database management systems",
+      "close_match_score": 0.5655,
+      "matching_uri": "http://data.europa.eu/esco/skill/ab1e97ed-2319-4293-a8b7-072d2648822f",
+      "match_type": "close_match",
+      "normalized": true,
+      "normalization_ts": "2026-06-09T23:01:59.732750Z"
+    },
+    {
+      "skill_id": "SKL-AC6757C3",
+      "skill_name": "Flutter",
+      "type": "Explicit",
+      "extraction": "PhraseMatcher-Vocabulary-Match",
+      "category": "Mobile",
+      "matched_token": "Flutter",
+      "confidence": 0.94,
+      "esco_uri": null,
+      "source": "ujuzi_local",
+      "close_match_esco_uri": "http://data.europa.eu/esco/skill/976455eb-5bbe-4493-ae64-ed16c3b009ea",
+      "close_match_label": "mobile operating systems",
+      "close_match_score": 0.5537,
+      "matching_uri": "http://data.europa.eu/esco/skill/976455eb-5bbe-4493-ae64-ed16c3b009ea",
+      "match_type": "close_match",
+      "normalized": true,
+      "normalization_ts": "2026-06-09T23:01:59.732750Z"
+    },
+    {
+      "skill_id": "SKL-C6BD2FEB",
+      "skill_name": "GCP",
+      "type": "Explicit",
+      "extraction": "PhraseMatcher-Vocabulary-Match",
+      "category": "Cloud",
+      "matched_token": "GCP",
+      "confidence": 0.94,
+      "esco_uri": null,
+      "source": "ujuzi_local",
+      "close_match_esco_uri": "http://data.europa.eu/esco/skill/6195c5f7-a4fb-425d-a3dd-c4467c4471a3",
+      "close_match_label": "deploy cloud resource",
+      "close_match_score": 0.5667,
+      "matching_uri": "http://data.europa.eu/esco/skill/6195c5f7-a4fb-425d-a3dd-c4467c4471a3",
+      "match_type": "close_match",
+      "normalized": true,
+      "normalization_ts": "2026-06-09T23:01:59.732750Z"
+    },
+    {
+      "skill_id": "SKL-1A71E1F0",
+      "skill_name": "Git",
+      "type": "Explicit",
+      "extraction": "PhraseMatcher-Vocabulary-Match",
+      "category": "software and applications development and analysis",
+      "matched_token": "Git",
+      "confidence": 0.94,
+      "esco_uri": "http://data.europa.eu/esco/skill/9d2e926f-53d9-41f5-98f3-19dfaa687f3f",
+      "source": "ujuzi_bridge",
+      "close_match_esco_uri": null,
+      "close_match_label": null,
+      "close_match_score": null,
+      "matching_uri": "http://data.europa.eu/esco/skill/9d2e926f-53d9-41f5-98f3-19dfaa687f3f",
+      "match_type": "esco",
+      "normalized": true,
+      "normalization_ts": "2026-06-09T23:01:59.732750Z"
+    },
+    {
+      "skill_id": "SKL-E44715B4",
+      "skill_name": "Go",
+      "type": "Explicit",
+      "extraction": "PhraseMatcher-Vocabulary-Match",
+      "category": "Programming Languages",
+      "matched_token": "Go",
+      "confidence": 0.94,
+      "esco_uri": null,
+      "source": "ujuzi_local",
+      "close_match_esco_uri": "http://data.europa.eu/esco/skill/034c29fa-c3ba-45ea-b8f3-bf8e3705e386",
+      "close_match_label": "Erlang",
+      "close_match_score": 0.5744,
+      "matching_uri": "http://data.europa.eu/esco/skill/034c29fa-c3ba-45ea-b8f3-bf8e3705e386",
+      "match_type": "close_match",
+      "normalized": true,
+      "normalization_ts": "2026-06-09T23:01:59.732750Z"
+    },
+    {
+      "skill_id": "SKL-49212EC4",
+      "skill_name": "GraphQL",
+      "type": "Explicit",
+      "extraction": "PhraseMatcher-Vocabulary-Match",
+      "category": "Architecture",
+      "matched_token": "GraphQL",
+      "confidence": 0.94,
+      "esco_uri": null,
+      "source": "ujuzi_local",
+      "close_match_esco_uri": "http://data.europa.eu/esco/skill/e819cc1e-09d9-47f2-b418-93972852daef",
+      "close_match_label": "MarkLogic",
+      "close_match_score": 0.4716,
+      "matching_uri": "http://data.europa.eu/esco/skill/e819cc1e-09d9-47f2-b418-93972852daef",
+      "match_type": "close_match",
+      "normalized": true,
+      "normalization_ts": "2026-06-09T23:01:59.732750Z"
+    }
+  ],
+  "skills_for_matching": [
+    {
+      "skill_name": "AWS",
+      "matching_uri": "http://data.europa.eu/esco/skill/38716afc-a93b-44ab-96cc-2ecf67edcf32",
+      "match_type": "close_match"
+    },
+    {
+      "skill_name": "Agile",
+      "matching_uri": "http://data.europa.eu/esco/skill/bec4359e-cb92-468f-a997-8fb28e32fba9",
+      "match_type": "esco"
+    },
+    {
+      "skill_name": "CI/CD",
+      "matching_uri": "http://data.europa.eu/esco/skill/ce8ae6ca-61d8-4174-b457-641de96cbff4",
+      "match_type": "close_match"
+    },
+    {
+      "skill_name": "Collaboration",
+      "matching_uri": "http://data.europa.eu/esco/skill/60c78287-22eb-4103-9c8c-28deaa460da0",
+      "match_type": "close_match"
+    },
+    {
+      "skill_name": "DevOps",
+      "matching_uri": "http://data.europa.eu/esco/skill/f0de4973-0a70-4644-8fd4-3a97080476f4",
+      "match_type": "esco"
+    },
+    {
+      "skill_name": "Django",
+      "matching_uri": "http://data.europa.eu/esco/skill/8c88d336-c249-4537-b26e-d679a85c4b9b",
+      "match_type": "close_match"
+    },
+    {
+      "skill_name": "Docker",
+      "matching_uri": "http://data.europa.eu/esco/skill/ce8ae6ca-61d8-4174-b457-641de96cbff4",
+      "match_type": "close_match"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "matching_uri": "http://data.europa.eu/esco/skill/ab1e97ed-2319-4293-a8b7-072d2648822f",
+      "match_type": "close_match"
+    },
+    {
+      "skill_name": "FastAPI",
+      "matching_uri": "http://data.europa.eu/esco/skill/8c88d336-c249-4537-b26e-d679a85c4b9b",
+      "match_type": "close_match"
+    },
+    {
+      "skill_name": "Firebase",
+      "matching_uri": "http://data.europa.eu/esco/skill/ab1e97ed-2319-4293-a8b7-072d2648822f",
+      "match_type": "close_match"
+    },
+    {
+      "skill_name": "Flutter",
+      "matching_uri": "http://data.europa.eu/esco/skill/976455eb-5bbe-4493-ae64-ed16c3b009ea",
+      "match_type": "close_match"
+    },
+    {
+      "skill_name": "GCP",
+      "matching_uri": "http://data.europa.eu/esco/skill/6195c5f7-a4fb-425d-a3dd-c4467c4471a3",
+      "match_type": "close_match"
+    },
+    {
+      "skill_name": "Git",
+      "matching_uri": "http://data.europa.eu/esco/skill/9d2e926f-53d9-41f5-98f3-19dfaa687f3f",
+      "match_type": "esco"
+    },
+    {
+      "skill_name": "Go",
+      "matching_uri": "http://data.europa.eu/esco/skill/034c29fa-c3ba-45ea-b8f3-bf8e3705e386",
+      "match_type": "close_match"
+    },
+    {
+      "skill_name": "GraphQL",
+      "matching_uri": "http://data.europa.eu/esco/skill/e819cc1e-09d9-47f2-b418-93972852daef",
+      "match_type": "close_match"
+    },
+    {
+      "skill_name": "JavaScript",
+      "matching_uri": "http://data.europa.eu/esco/skill/3cd569a2-4f88-4c1e-9995-8dce8c5e51a7",
+      "match_type": "esco"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "matching_uri": "http://data.europa.eu/esco/skill/ce8ae6ca-61d8-4174-b457-641de96cbff4",
+      "match_type": "close_match"
+    },
+    {
+      "skill_name": "Linux",
+      "matching_uri": "http://data.europa.eu/esco/skill/1de3942b-99d8-41e8-9ef0-fbc9e9f6307b",
+      "match_type": "close_match"
+    },
+    {
+      "skill_name": "M-Pesa",
+      "matching_uri": "http://data.europa.eu/esco/skill/bdcac0c8-b77a-4640-9eaf-c0cf3efd1e23",
+      "match_type": "close_match"
+    },
+    {
+      "skill_name": "Machine Learning",
+      "matching_uri": "http://data.europa.eu/esco/skill/3a2d5b45-56e4-4f5a-a55a-4a4a65afdc43",
+      "match_type": "esco"
+    },
+    {
+      "skill_name": "Mentorship",
+      "matching_uri": "http://data.europa.eu/esco/skill/045f71e6-0699-4169-8a54-9c6b96f3174d",
+      "match_type": "esco"
+    },
+    {
+      "skill_name": "Microservices",
+      "matching_uri": "http://data.europa.eu/esco/skill/83218cac-3599-417e-93d2-26013cdccd98",
+      "match_type": "close_match"
+    },
+    {
+      "skill_name": "Mobile Development",
+      "matching_uri": "http://data.europa.eu/esco/skill/b8c01891-e3df-4a4b-948d-95b45e1788f5",
+      "match_type": "close_match"
+    },
+    {
+      "skill_name": "MongoDB",
+      "matching_uri": "http://data.europa.eu/esco/skill/29fb0fb5-dfc4-4098-ac9b-3a712000f48f",
+      "match_type": "close_match"
+    },
+    {
+      "skill_name": "MySQL",
+      "matching_uri": "http://data.europa.eu/esco/skill/4da171e5-779c-4983-a76f-91c16751e99f",
+      "match_type": "esco"
+    },
+    {
+      "skill_name": "Natural Language Processing",
+      "matching_uri": "http://data.europa.eu/esco/skill/fff0e2cd-d0bd-4b02-9daf-158b79d9688a",
+      "match_type": "esco"
+    },
+    {
+      "skill_name": "Node.js",
+      "matching_uri": "http://data.europa.eu/esco/skill/9b9de2a4-d8af-4a7b-933a-a8334ae60067",
+      "match_type": "close_match"
+    },
+    {
+      "skill_name": "PHP",
+      "matching_uri": "http://data.europa.eu/esco/skill/4350c38d-0fe9-4ca7-bab9-40ed7f72b04f",
+      "match_type": "esco"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "matching_uri": "http://data.europa.eu/esco/skill/a8d07b5a-c1a1-42c6-9d53-db9c7a2ca996",
+      "match_type": "esco"
+    },
+    {
+      "skill_name": "Python",
+      "matching_uri": "http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d",
+      "match_type": "esco"
+    },
+    {
+      "skill_name": "REST API",
+      "matching_uri": "http://data.europa.eu/esco/skill/6b643893-0a1f-4f6c-83a1-e7eef75849b9",
+      "match_type": "close_match"
+    },
+    {
+      "skill_name": "React",
+      "matching_uri": "http://data.europa.eu/esco/skill/8c88d336-c249-4537-b26e-d679a85c4b9b",
+      "match_type": "close_match"
+    },
+    {
+      "skill_name": "React Native",
+      "matching_uri": "http://data.europa.eu/esco/skill/b8c01891-e3df-4a4b-948d-95b45e1788f5",
+      "match_type": "close_match"
+    },
+    {
+      "skill_name": "Redis",
+      "matching_uri": "http://data.europa.eu/esco/skill/ab1e97ed-2319-4293-a8b7-072d2648822f",
+      "match_type": "close_match"
+    },
+    {
+      "skill_name": "database management systems",
+      "matching_uri": "http://data.europa.eu/esco/skill/ab1e97ed-2319-4293-a8b7-072d2648822f",
+      "match_type": "esco"
+    },
+    {
+      "skill_name": "Scikit-learn",
+      "matching_uri": "http://data.europa.eu/esco/skill/3a2d5b45-56e4-4f5a-a55a-4a4a65afdc43",
+      "match_type": "close_match"
+    },
+    {
+      "skill_name": "Scrum",
+      "matching_uri": "http://data.europa.eu/esco/skill/bec4359e-cb92-468f-a997-8fb28e32fba9",
+      "match_type": "esco"
+    },
+    {
+      "skill_name": "Terraform",
+      "matching_uri": "http://data.europa.eu/esco/skill/ce8ae6ca-61d8-4174-b457-641de96cbff4",
+      "match_type": "close_match"
+    },
+    {
+      "skill_name": "TypeScript",
+      "matching_uri": "http://data.europa.eu/esco/skill/867137fb-ff1b-4ca3-99f3-cb6969aa2c68",
+      "match_type": "esco"
+    },
+    {
+      "skill_name": "computer vision",
+      "matching_uri": "http://data.europa.eu/esco/skill/7b0d5000-00da-4864-b776-6de49a87a669",
+      "match_type": "esco"
+    },
+    {
+      "skill_name": "lead others",
+      "matching_uri": "http://data.europa.eu/esco/skill/75d8e5d9-bef3-418b-9011-01bff9f27207",
+      "match_type": "esco"
+    },
+    {
+      "skill_name": "think creatively",
+      "matching_uri": "http://data.europa.eu/esco/skill/c624c6a3-b0ba-4a31-a296-0d433fe47e41",
+      "match_type": "esco"
+    },
+    {
+      "skill_name": "work efficiently",
+      "matching_uri": "http://data.europa.eu/esco/skill/7a93e22f-54d8-4bf0-9213-d711f6601b49",
+      "match_type": "esco"
+    },
+    {
+      "skill_name": "Leadership",
+      "matching_uri": "http://data.europa.eu/esco/skill/75d8e5d9-bef3-418b-9011-01bff9f27207",
+      "match_type": "esco"
+    },
+    {
+      "skill_name": "Team Management",
+      "matching_uri": "http://data.europa.eu/esco/skill/75d8e5d9-bef3-418b-9011-01bff9f27207",
+      "match_type": "esco"
+    },
+    {
+      "skill_name": "data engineering",
+      "matching_uri": "http://data.europa.eu/esco/skill/48db96bf-3314-45c6-bad8-fdb6e20e5639",
+      "match_type": "esco"
+    },
+    {
+      "skill_name": "cyber security",
+      "matching_uri": "http://data.europa.eu/esco/skill/8088750d-8388-4170-a76f-48354c469c44",
+      "match_type": "esco"
+    },
+    {
+      "skill_name": "Backend Development",
+      "matching_uri": "http://data.europa.eu/esco/skill/6b643893-0a1f-4f6c-83a1-e7eef75849b9",
+      "match_type": "close_match"
+    },
+    {
+      "skill_name": "PesaLink",
+      "matching_uri": "http://data.europa.eu/esco/skill/84f583f4-f32a-4202-9b92-e25f0c978410",
+      "match_type": "close_match"
+    },
+    {
+      "skill_name": "system design",
+      "matching_uri": "http://data.europa.eu/esco/skill/fae27053-8924-4bfd-b565-c9fe502044c9",
+      "match_type": "esco"
+    }
+  ],
+  "summary": {
+    "total_skills": 50,
+    "explicit_count": 43,
+    "implicit_count": 7,
+    "esco_matched_count": 23,
+    "close_match_count": 27,
+    "unmatched_count": 0,
+    "categories": [
+      "database and network design and administration",
+      "Systems",
+      "computer programming",
+      "Architecture",
+      "Web Frameworks",
+      "ICT project management methodologies",
+      "management and administration",
+      "language acquisition",
+      "database management systems",
+      "computer use",
+      "Fintech",
+      "Cloud",
+      "Soft Skills",
+      "DevOps",
+      "thinking creatively and innovatively",
+      "information and communication technologies not elsewhere classified",
+      "Databases",
+      "leading others",
+      "working efficiently",
+      "military and defence",
+      "principles of artificial intelligence",
+      "Mobile",
+      "software and applications development and analysis",
+      "Programming Languages",
+      "supporting others",
+      "Machine Learning"
+    ]
+  }
+}

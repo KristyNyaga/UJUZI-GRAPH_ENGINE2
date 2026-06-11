@@ -1,0 +1,23 @@
+<!--
+  Figma Code Connect — StatPill
+  Maps the dashboard skill-count pill to its Django template + CSS implementation.
+
+  Used on: recommender/templates/recommender/dashboard.html (Last Resume Scan panel)
+  Styles:  recommender/static/recommender/css/style.css (.stat-pill, .stat-value, .stat-label)
+
+  After Figma MCP auth, link this to a Figma component named "Stat Pill" and run:
+    npx figma connect publish
+-->
+<div class="stat-pill text-center" data-figma-component="Stat Pill">
+  <div class="stat-value">{{ value }}</div>
+  <div class="stat-label">{{ label }}</div>
+</div>
+
+<!-- Example instances from dashboard.html -->
+<!-- Explicit / Implicit / Total skill counts -->
+<!--
+  <div class="stat-pill text-center">
+    <div class="stat-value">12</div>
+    <div class="stat-label">Explicit</div>
+  </div>
+-->

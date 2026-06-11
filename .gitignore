@@ -1,0 +1,124 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+pip-log.txt
+pip-delete-this-directory.txt
+
+# --- Virtual environments ---
+.venv/
+venv/
+ENV/
+env/
+.python-version
+
+# --- Django ---
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+*.sqlite3
+*.db
+staticfiles/
+media/
+logs/
+
+# --- Environment / secrets (never commit) ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.jks
+credentials.json
+secrets.json
+service-account*.json
+release-keystore.*
+
+# --- IDE / editor / OS ---
+.idea/
+.vscode/
+.cursor/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+ehthumbs.db
+desktop.ini
+*.lnk
+nul
+
+# --- ML model weights (install locally — see models/README.md) ---
+# Ignore all contents under models/ except the README
+models/**
+!models/README.md
+
+# Weight / checkpoint file types (anywhere in the repo)
+*.whl
+*.safetensors
+*.bin
+pytorch_model.bin
+model.safetensors
+*.pt
+*.pth
+*.onnx
+*.h5
+*.ckpt
+**/checkpoints/
+
+# HuggingFace / torch / spaCy caches
+.cache/
+.huggingface/
+models/.cache/
+models/en_blank/
+
+# --- Generated training data (regenerate with training/generate_ner_dataset.py) ---
+training/data/**
+!training/data/.gitkeep
+
+# --- Optional large raw ESCO dumps (built dictionary + career_graph CSVs are committed) ---
+data/esco_data/
+
+# --- Database dumps / local backups ---
+*.sql
+*.dump
+backups/
+
+# --- Testing / coverage / linters ---
+.coverage
+.coverage.*
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Node (if frontend tooling is added later) ---
+node_modules/
+
+# --- Local-only snippets / sample CVs with real PII ---
+scripts/_alekhya_cv_snippet.txt

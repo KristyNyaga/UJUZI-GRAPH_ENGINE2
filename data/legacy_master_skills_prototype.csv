@@ -1,0 +1,96 @@
+preferredLabel,altLabels,category
+Python,Python scripting|Python programming|Python3|py|python lang,Programming Languages
+JavaScript,JS|JavaScript programming|ECMAScript|Node.js|NodeJS|node js,Programming Languages
+TypeScript,TS|TypeScript programming,Programming Languages
+Java,Java programming|Core Java|Java SE|Java EE,Programming Languages
+Kotlin,Kotlin programming|Kotlin Android,Programming Languages
+Swift,Swift programming|Swift iOS,Programming Languages
+C++,C plus plus|CPP|C/C++,Programming Languages
+C#,C sharp|CSharp|dotnet C#,Programming Languages
+Go,Golang|Go programming|Go lang,Programming Languages
+Rust,Rust programming|Rust lang,Programming Languages
+PHP,PHP scripting|PHP programming,Programming Languages
+Ruby,Ruby programming|Ruby on Rails|RoR,Programming Languages
+Scala,Scala programming,Programming Languages
+R,R programming|R language|R stats,Programming Languages
+MATLAB,MATLAB programming,Programming Languages
+Dart,Dart programming|Dart lang|Flutter Dart,Programming Languages
+SQL,Structured Query Language|MySQL|PostgreSQL|SQLite|MSSQL|Oracle SQL|T-SQL,Databases
+NoSQL,Non-relational databases|document store,Databases
+MongoDB,Mongo|MongoDB database,Databases
+PostgreSQL,Postgres|PostgreSQL database|pg,Databases
+MySQL,MySQL database|MariaDB,Databases
+Redis,Redis cache|Redis database,Databases
+Cassandra,Apache Cassandra|Cassandra DB,Databases
+Firebase,Firebase database|Google Firebase|Firestore,Databases
+Elasticsearch,Elastic search|ELK stack|ElasticSearch,Databases
+Neo4j,Graph database|Neo4j graph|Cypher,Databases
+React,ReactJS|React.js|React framework|React web,Web Frameworks
+Angular,AngularJS|Angular framework|Angular 2+,Web Frameworks
+Vue.js,VueJS|Vue framework|Vuex,Web Frameworks
+Next.js,NextJS|Next framework,Web Frameworks
+Django,Django framework|Django REST,Web Frameworks
+Flask,Flask framework|Flask API|Flask web,Web Frameworks
+FastAPI,Fast API|FastAPI framework,Web Frameworks
+Spring Boot,Spring framework|Spring MVC|SpringBoot,Web Frameworks
+Laravel,Laravel framework|Laravel PHP,Web Frameworks
+Express.js,ExpressJS|Express framework|Express,Web Frameworks
+Node.js,NodeJS|Node js|Node,Web Frameworks
+TensorFlow,TF|TensorFlow machine learning|tensorflow 2,Machine Learning
+PyTorch,Torch|PyTorch framework,Machine Learning
+Scikit-learn,sklearn|scikit learn|Scikit Learn,Machine Learning
+Keras,Keras deep learning,Machine Learning
+Hugging Face,HuggingFace|Transformers library|huggingface transformers,Machine Learning
+Machine Learning,ML|machine learning engineering|applied ML|predictive modeling,Machine Learning
+Deep Learning,DL|neural networks|deep neural networks,Machine Learning
+Natural Language Processing,NLP|text analytics|computational linguistics|language models,Machine Learning
+Computer Vision,CV|image recognition|object detection|image processing,Machine Learning
+Data Science,data analysis|data analytics|statistical analysis|data modelling,Data
+Data Engineering,data pipelines|ETL|data infrastructure|data ops,Data
+Apache Spark,Spark|PySpark|Spark streaming,Data
+Apache Kafka,Kafka|Kafka streaming|event streaming,Data
+Tableau,Tableau desktop|data visualization|Tableau server,Data
+Power BI,PowerBI|Microsoft Power BI|business intelligence,Data
+Docker,Docker containers|containerization|Docker compose|Dockerfile,DevOps
+Kubernetes,K8s|Kubernetes orchestration|kubectl,DevOps
+AWS,Amazon Web Services|AWS cloud|Amazon cloud|EC2|S3|Lambda,Cloud
+GCP,Google Cloud Platform|Google Cloud|BigQuery|GKE,Cloud
+Azure,Microsoft Azure|Azure cloud|Azure DevOps,Cloud
+Terraform,Infrastructure as code|IaC|Terraform automation,DevOps
+CI/CD,continuous integration|continuous deployment|CI pipeline|CD pipeline|DevOps pipeline,DevOps
+Git,version control|GitHub|GitLab|Bitbucket|source control,DevOps
+Linux,Linux administration|Unix|Bash scripting|shell scripting,Systems
+Cybersecurity,information security|network security|penetration testing|ethical hacking,Security
+Android Development,Android app development|Android SDK|Android Studio|android app,Mobile
+iOS Development,iOS app development|Xcode|Swift iOS|Objective-C|ios app,Mobile
+Flutter,Flutter development|Dart Flutter|cross-platform mobile|flutah,Mobile
+React Native,React Native development|cross-platform React,Mobile
+Mobile Development,mobile app development|mobile apps|play store|app store,Mobile
+REST API,RESTful API|REST services|API development|HTTP API,Architecture
+GraphQL,Graph QL|GraphQL API,Architecture
+Microservices,microservices architecture|service-oriented architecture|SOA,Architecture
+Agile,Agile methodology|Scrum|Kanban|SAFe|sprint planning,Project Management
+Scrum,Scrum methodology|Scrum master|sprint|retrospective,Project Management
+Project Management,project coordination|project delivery|program management,Project Management
+Leadership,team leadership|people management|team management|leading teams,Soft Skills
+Team Management,managing teams|team lead|supervising engineers,Soft Skills
+Communication,written communication|verbal communication|stakeholder communication|presentation skills,Soft Skills
+Stakeholder Management,stakeholder engagement|client management|requirements gathering,Soft Skills
+Problem Solving,analytical thinking|critical thinking|troubleshooting|debugging,Soft Skills
+Collaboration,teamwork|cross-functional collaboration|team player|cross-functional,Soft Skills
+Mentorship,coaching|mentoring junior developers|knowledge transfer,Soft Skills
+Performance Optimization,performance tuning|reduced latency|optimized performance,Engineering
+UI/UX Design,user interface design|user experience|UX design|UI design|Figma|Sketch,Design
+HTML,HTML5|hypertext markup language,Web
+CSS,CSS3|Cascading Style Sheets|SASS|SCSS|styled components,Web
+Tailwind CSS,Tailwind|Tailwind framework,Web
+Blockchain,blockchain development|smart contracts|Solidity|Web3|DeFi,Emerging Tech
+Cloud Architecture,cloud design|distributed systems|scalable systems|cloud solutions,Architecture
+System Design,system architecture|architected systems|system design,Architecture
+Backend Development,backend engineering|server-side development|API backend,Architecture
+Deployment Management,deployment|launched|shipped|released,DevOps
+Databases,database management|database design|DBMS,Databases
+DevOps,DevOps engineering|DevOps practices|site reliability,DevOps
+PesaLink,pesa link|pesalink integration|bank transfer API,Fintech
+M-Pesa,mpesa integration|mobile money|safaricom mpesa,Fintech
+Product Management,product strategy|product roadmap|product owner,Project Management

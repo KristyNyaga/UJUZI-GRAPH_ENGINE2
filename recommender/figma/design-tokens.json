@@ -1,0 +1,36 @@
+{
+  "$schema": "https://design-tokens.github.io/community-group/format/",
+  "description": "Ujuzi Career Recommender design tokens — extracted from recommender/static/recommender/css/style.css for Figma variable import via figma-generate-library.",
+  "color": {
+    "primary": { "$value": "#1a56db", "$type": "color" },
+    "primary-dark": { "$value": "#1241a8", "$type": "color" },
+    "primary-light": { "$value": "#3b82f6", "$type": "color" },
+    "accent": { "$value": "#60a5fa", "$type": "color" },
+    "background": { "$value": "#f0f5ff", "$type": "color" },
+    "surface": { "$value": "#ffffff", "$type": "color" },
+    "text": { "$value": "#1e293b", "$type": "color" },
+    "muted": { "$value": "#64748b", "$type": "color" },
+    "border": { "$value": "#dbeafe", "$type": "color" },
+    "stat-pill-bg": { "$value": "#eff6ff", "$type": "color" },
+    "skill-explicit-bg": { "$value": "#dbeafe", "$type": "color" },
+    "skill-explicit-text": { "$value": "#1241a8", "$type": "color" },
+    "skill-implicit-bg": { "$value": "#e0f2fe", "$type": "color" },
+    "skill-implicit-text": { "$value": "#0369a1", "$type": "color" },
+    "skill-missing-bg": { "$value": "#fef2f2", "$type": "color" },
+    "skill-missing-text": { "$value": "#b91c1c", "$type": "color" }
+  },
+  "dimension": {
+    "radius-card": { "$value": "12px", "$type": "dimension" },
+    "radius-stat-pill": { "$value": "10px", "$type": "dimension" },
+    "radius-badge": { "$value": "20px", "$type": "dimension" }
+  },
+  "shadow": {
+    "card": { "$value": "0 4px 20px rgba(26, 86, 219, 0.08)", "$type": "shadow" },
+    "navbar": { "$value": "0 2px 12px rgba(26, 86, 219, 0.25)", "$type": "shadow" }
+  },
+  "typography": {
+    "font-family": { "$value": "Segoe UI, system-ui, -apple-system, sans-serif", "$type": "fontFamily" },
+    "stat-value-size": { "$value": "24px", "$type": "dimension" },
+    "stat-label-size": { "$value": "11px", "$type": "dimension" }
+  }
+}

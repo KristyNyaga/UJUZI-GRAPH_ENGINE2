@@ -1,0 +1,145 @@
+{% extends 'recommender/base.html' %}
+{% load static %}
+
+{% block title %}Discover a Role — Ujuzi{% endblock %}
+
+{% block extra_head %}
+<link href="{% static 'recommender/css/career-flow.css' %}" rel="stylesheet">
+{% endblock %}
+
+{% block content %}
+<div class="career-flow-page">
+  <div class="career-flow-topnav">
+    <div class="career-flow-brand">
+      <div class="career-flow-brand-mark">u</div>
+      <div>
+        <div class="career-flow-brand-title">ujuzi</div>
+        <div class="career-flow-brand-sub">career intelligence</div>
+      </div>
+    </div>
+    <nav class="career-flow-tabs">
+      <a href="/nlpengine/" class="career-flow-tab"><span class="career-flow-tab-num">01</span> CV Pipeline</a>
+      <a href="{% url 'recommender:explore_jobs' resume_id=resume.resume_id %}" class="career-flow-tab"><span class="career-flow-tab-num">02</span> Explore Matches</a>
+      <a href="{% url 'recommender:discover_jobs' resume_id=resume.resume_id %}" class="career-flow-tab active"><span class="career-flow-tab-num">03</span> Discover Role</a>
+    </nav>
+  </div>
+
+  <div class="career-flow-hero">
+    <h1>Discover a Role</h1>
+    <p>Select a job to evaluate your fit and get an upskilling pathway.</p>
+  </div>
+
+  <div class="career-flow-card career-flow-form-card">
+    <form method="get" class="career-flow-form-row" id="discoverForm">
+      <div class="career-flow-select-wrap">
+        <select name="job" id="jobSelect" class="career-flow-select" required>
+          <option value="">Select an ESCO occupation...</option>
+          {% for job in available_jobs %}
+          <option value="{{ job.occupation_uri }}" {% if job.occupation_uri == selected_job_uri %}selected{% endif %}>
+            {{ job.job_title }}
+          </option>
+          {% endfor %}
+        </select>
+      </div>
+      <button type="submit" class="btn-career-primary" id="evaluateBtn" {% if not selected_job_uri %}disabled{% endif %}>
+        Evaluate
+      </button>
+    </form>
+  </div>
+
+  {% if evaluation %}
+  <div class="mt-4">
+    <div class="eval-grid">
+      <div class="career-flow-card eval-card-inner text-center">
+        <h3>Match Score</h3>
+        <div class="donut-wrap mx-auto" aria-label="{{ evaluation.match_score|floatformat:0 }} percent match">
+          <div class="donut-ring" style="--donut-gradient: conic-gradient({% if evaluation.match_score >= 75 %}#22c55e{% elif evaluation.match_score >= 50 %}#f59e0b{% else %}#ef4444{% endif %} 0deg {{ evaluation.match_score|floatformat:0 }}%, #e2e8f0 {{ evaluation.match_score|floatformat:0 }}% 360deg);">
+            <div class="donut-hole" style="width:70px;height:70px;">
+              <span class="donut-pct">{{ evaluation.match_score|floatformat:0 }}%</span>
+              <span class="donut-label">Match</span>
+            </div>
+          </div>
+        </div>
+        <h2 class="eval-match-title">{{ evaluation.job_title }}</h2>
+        <p class="eval-match-stats">
+          {{ evaluation.matched_count }} of {{ evaluation.total_required }} essential skills matched
+        </p>
+      </div>
+
+      <div class="career-flow-card eval-card-inner">
+        <h3>Missing Skills</h3>
+        {% if evaluation.missing_skills %}
+        <div class="skill-cloud">
+          {% for skill in evaluation.missing_skills %}
+          <span class="skill-badge skill-missing">{{ skill.label }}</span>
+          {% endfor %}
+        </div>
+        {% else %}
+        <span class="skill-badge skill-explicit">Full match — no gaps</span>
+        {% endif %}
+      </div>
+    </div>
+
+    {% if learning_paths %}
+    <div class="career-flow-card pathway-card-inner">
+      <h3 class="text-uppercase small text-muted fw-semibold mb-1" style="letter-spacing:0.06em;">Upskilling Pathway</h3>
+      <p class="pathway-intro">
+        Stepping-stone skills to bridge each gap, ordered by lowest cognitive cost.
+      </p>
+
+      {% for path in learning_paths %}
+      <div class="pathway-item">
+        <div class="pathway-header">
+          <p class="pathway-target">Target: {{ path.target_label }}</p>
+          <span class="pathway-status {% if path.status == 'Path Found' %}found{% else %}missing{% endif %}">
+            {{ path.status }}
+          </span>
+        </div>
+
+        {% if path.stepping_stones %}
+        <div class="pathway-steps">
+          {% for stone in path.stepping_stones %}
+          <div class="pathway-step">
+            <span class="step-marker">{{ forloop.counter }}</span>
+            <span class="step-label">{{ stone.label }}</span>
+            {% if not forloop.last %}
+            <i class="bi bi-arrow-right step-arrow"></i>
+            {% endif %}
+          </div>
+          {% endfor %}
+        </div>
+        <p class="pathway-cost">
+          Cognitive cost: <strong>{{ path.total_cognitive_cost }}</strong>
+        </p>
+        {% else %}
+        <p class="text-muted small mb-0">No pathway available for this skill.</p>
+        {% endif %}
+      </div>
+      {% endfor %}
+    </div>
+    {% endif %}
+  </div>
+  {% endif %}
+
+  <div class="career-flow-actions">
+    <a href="{% url 'recommender:explore_jobs' resume_id=resume.resume_id %}" class="btn-career-action" style="flex:1;min-width:240px;">
+      <i class="bi bi-chevron-left"></i> Explore Top Matches
+    </a>
+    <a href="/nlpengine/" class="btn-career-action">
+      <i class="bi bi-arrow-left"></i> Back to CV Pipeline
+    </a>
+  </div>
+</div>
+{% endblock %}
+
+{% block extra_js %}
+<script>
+  const jobSelect = document.getElementById('jobSelect');
+  const evaluateBtn = document.getElementById('evaluateBtn');
+  if (jobSelect && evaluateBtn) {
+    jobSelect.addEventListener('change', function () {
+      evaluateBtn.disabled = !this.value;
+    });
+  }
+</script>
+{% endblock %}
